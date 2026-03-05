@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+<title>Currency Converter</title>
+</head>
+
+<body class="bg-black d-flex justify-content-center align-items-center min-vh-100">
+
+<div class="card text-center shadow-lg p-3" style="width:700px;">
+  
+  <div class="card-header fw-bold text-uppercase">
+    Currency Converter
+  </div>
+
+  <div class="card-body">
+
+    <!-- Amount + Swap -->
+    <div class="row g-2 mb-4">
+      <div class="col-7">
+        <input type="text" class="form-control amount" placeholder="Amount" value="1" >
+      </div>
+
+      <div class="col-5">
+        <button id="swapBtn" class="btn btn-outline-secondary w-100">
+          ⇅
+        </button>
+      </div>
+    </div>
+
+    <!-- From Currency -->
+    <div class="input-group mb-3">
+      <span class="input-group-text">
+        <img id="fromFlag" width="25">
+      </span>
+      <select id="fromCurrency" class="form-select"></select>
+    </div>
+
+    <!-- To Currency -->
+    <div class="input-group mb-4">
+      <span class="input-group-text">
+        <img id="toFlag" width="25">
+      </span>
+      <select id="toCurrency" class="form-select"></select>
+    </div>
+
+    <!-- Convert Button -->
+    <button class="btn btn-dark w-100 mb-3 convertBtn">
+      Convert
+    </button>
+
+    <!-- Result -->
+    <h4 class="result text-success fw-bold"></h4>
+
+  </div>
+</div>
+
+<script src="country.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>

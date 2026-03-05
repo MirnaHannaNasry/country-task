@@ -1,0 +1,34 @@
+.main {
+  position: relative; 
+ 
+}
+
+.main select {
+  width: 100%;
+  padding-left: 40px; 
+
+}
+
+.main img {
+  position: absolute; 
+ left: 1%;
+  width: 7%;
+}
+
+.mainn {
+  position: relative; 
+  display: inline-block;
+ 
+}
+
+.mainn select {
+  width: 100%;
+  padding-left: 40px; 
+
+}
+
+.mainn img {
+  position: absolute; 
+ left: 1%;
+  width: 7%;
+}
